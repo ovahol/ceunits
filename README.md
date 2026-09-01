@@ -11,7 +11,7 @@ electrical safety test values, infusion/ventilator flow and volume, and more.
 go get github.com/ovahol/ceunits@latest
 ```
 
-Requires Go 1.25.1 or later.
+Requires Go 1.27.0 or later.
 
 ## Quick start
 
